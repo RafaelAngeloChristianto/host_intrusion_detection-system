@@ -1,0 +1,6 @@
+Flask==2.3.3
+SQLAlchemy==2.0.21
+psutil==5.9.5
+watchdog==3.0.0
+pywin32==306
+flask-cors==4.0.0

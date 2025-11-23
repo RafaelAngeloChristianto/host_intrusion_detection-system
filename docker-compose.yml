@@ -1,0 +1,15 @@
+version: '3.8'
+
+services:
+  sentinelwatch:
+    build: .
+    ports:
+      - "5000:5000"
+    volumes:
+      - ./data:/app/data
+      - ./logs:/app/logs
+    environment:
+      - PYTHONPATH=/app
+      - FLASK_ENV=production
+    restart: unless-stopped
+    container_name: sentinelwatch-hids
