@@ -202,11 +202,7 @@ python -m pytest tests/
 3. Commit your changes (`git commit -m 'Add amazing feature'`)
 4. Push to the branch (`git push origin feature/amazing-feature`)
 5. Open a Pull Request
-
-## 📄 License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
+=
 ## 🎯 Use Cases
 
 - **Enterprise Security** - Monitor critical Windows servers and workstations
@@ -214,22 +210,6 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 - **Compliance** - Meet regulatory requirements for system monitoring
 - **Threat Hunting** - Proactive identification of advanced persistent threats
 - **Security Research** - Study malware behavior and attack patterns
-
-## 🔮 Roadmap
-
-- [ ] Machine learning-based anomaly detection
-- [ ] Integration with SIEM platforms
-- [ ] Advanced threat intelligence feeds
-- [ ] Behavioral analysis engine
-- [ ] Cloud deployment options
-- [ ] Mobile dashboard application
-
-## 📞 Support
-
-For questions, issues, or contributions:
-- Create an issue on GitHub
-- Email: support@sentinelwatch.com
-- Documentation: [Wiki](https://github.com/yourusername/sentinelwatch/wiki)
 
 ---
 
